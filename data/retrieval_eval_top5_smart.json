@@ -1,0 +1,702 @@
+[
+  {
+    "doc_id": 3648,
+    "question": "does steph curry have a brother that plays in the nba",
+    "gold_answer": "Yes",
+    "answer_type": "yesno",
+    "hit": null
+  },
+  {
+    "doc_id": 819,
+    "question": "when was the last time the chicago white sox won the world series",
+    "gold_answer": "2005",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 9012,
+    "question": "actors in a midsummer night's dream movie",
+    "gold_answer": "Olivia de Havilland ; Jean Muir ; Dick Powell ; Ross Alexander ; James Cagney ; Mickey Rooney ; Joe E. Brown ; Victor Jory ; Anita Louise ; Ian Hunter",
+    "answer_type": "list",
+    "hit": true
+  },
+  {
+    "doc_id": 8024,
+    "question": "how many times has widespread panic played red rocks",
+    "gold_answer": "54",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 7314,
+    "question": "when opposing the thumb which muscle is active",
+    "gold_answer": "opponens pollicis",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 4572,
+    "question": "who has the worst record in the nba history",
+    "gold_answer": "Minnesota Timberwolves",
+    "answer_type": "normal",
+    "hit": false
+  },
+  {
+    "doc_id": 3358,
+    "question": "who plays young snow white on once upon a time",
+    "gold_answer": "Bailee Madison",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 17870,
+    "question": "did hurricane audrey create a recorded storm surge",
+    "gold_answer": "Yes",
+    "answer_type": "yesno",
+    "hit": null
+  },
+  {
+    "doc_id": 2848,
+    "question": "who sang how far i'll go first",
+    "gold_answer": "Auli'i Cravalho",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 19349,
+    "question": "when do dean and sam find their dad",
+    "gold_answer": "in the episode `` Shadow . ''",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 13825,
+    "question": "what is the role of keratin in the skin",
+    "gold_answer": "outer layer",
+    "answer_type": "normal",
+    "hit": false
+  },
+  {
+    "doc_id": 1041,
+    "question": "the chemicals produced in plants which stimulate growth are called",
+    "gold_answer": "Plant hormones",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 976,
+    "question": "who sang always something there to remind me original",
+    "gold_answer": "Lou Johnson",
+    "answer_type": "normal",
+    "hit": false
+  },
+  {
+    "doc_id": 3070,
+    "question": "who is the de young museum named after",
+    "gold_answer": "M.H. de Young",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 7164,
+    "question": "who is the most richest person in the philippines",
+    "gold_answer": "Henry Sy",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 7623,
+    "question": "who played in the movie the sixth sense",
+    "gold_answer": "Bruce Willis </Li> <Li> Toni Collette </Li> <Li> Olivia Williams </Li> <Li> Haley Joel Osment",
+    "answer_type": "normal",
+    "hit": false
+  },
+  {
+    "doc_id": 16559,
+    "question": "the gods must be crazy 2 movie cast",
+    "gold_answer": "N ! xau as Xixo ; Eiros as Xiri ; Nadies as Xisa ; Hans Strydom as Dr. Stephen Marshall ; Lena Farugia as Dr. Ann Taylor ; Erick Bowen as Mateo ; Treasure Tshabalala as Timi ; Pierre Van Pletzen as George ; Lourens Swanepoel as Big Ben",
+    "answer_type": "list",
+    "hit": true
+  },
+  {
+    "doc_id": 19726,
+    "question": "who won america's next top model 21",
+    "gold_answer": "Keith Carlos",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 869,
+    "question": "who sang vocals on while my guitar gently weeps",
+    "gold_answer": "George Harrison ; Paul McCartney",
+    "answer_type": "list",
+    "hit": true
+  },
+  {
+    "doc_id": 18390,
+    "question": "who plays thisby in midsummer night's dream",
+    "gold_answer": "Francis Flute",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 6515,
+    "question": "when is the final show of americas got talent 2017",
+    "gold_answer": "September 20 , 2017",
+    "answer_type": "normal",
+    "hit": false
+  },
+  {
+    "doc_id": 17856,
+    "question": "an interdisciplinary study of human relationship with other organisms and the earth is called",
+    "gold_answer": "Human ecology",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 13746,
+    "question": "when was the last time mount fuji errupted",
+    "gold_answer": "1707 -- 1708",
+    "answer_type": "normal",
+    "hit": false
+  },
+  {
+    "doc_id": 7223,
+    "question": "which prime minister followed the policy of look east",
+    "gold_answer": "P.V. Narasimha Rao ; Atal Bihari Vajpayee ; Manmohan Singh",
+    "answer_type": "list",
+    "hit": true
+  },
+  {
+    "doc_id": 14719,
+    "question": "where does the pacific ocean begin and end",
+    "gold_answer": "Antarctic region in the South to the Arctic in the north",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 19309,
+    "question": "who plays eddie the eagle in the movie",
+    "gold_answer": "Taron Egerton",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 9115,
+    "question": "how many gates does miami international airport have",
+    "gold_answer": "131",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 212,
+    "question": "who sings the song sorry that i let you down",
+    "gold_answer": "NF",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 5231,
+    "question": "zen and the art of motorcycle maintenance bikes",
+    "gold_answer": "CB77 Super Hawk ; BMW , an R60 / 2",
+    "answer_type": "list",
+    "hit": true
+  },
+  {
+    "doc_id": 13848,
+    "question": "where was the great northfield minnesota raid filmed",
+    "gold_answer": "Jacksonville , Oregon",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 11149,
+    "question": "who does maria fall in love with in twelfth night",
+    "gold_answer": "Sir Toby Belch",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 9105,
+    "question": "who invented the quad jump in figure skating",
+    "gold_answer": "Kurt Browning",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 5094,
+    "question": "names of the four houses in harry potter",
+    "gold_answer": "Gryffindor ; Slytherin ; Ravenclaw ; Hufflepuff",
+    "answer_type": "list",
+    "hit": true
+  },
+  {
+    "doc_id": 7055,
+    "question": "what were the 2 sides in the english civil war",
+    "gold_answer": "Parliamentarians ( `` Roundheads '' ) ; Royalists ( `` Cavaliers '' )",
+    "answer_type": "list",
+    "hit": true
+  },
+  {
+    "doc_id": 11029,
+    "question": "what is bigger the titanic or the hindenburg",
+    "gold_answer": "Titanic",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 3349,
+    "question": "where were the first oreo sandwich cookie sold in the us",
+    "gold_answer": "1912",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 3039,
+    "question": "where can the purple loosestrife be found today",
+    "gold_answer": "Europe ; Asia ; northwest Africa ; southeastern Australia",
+    "answer_type": "list",
+    "hit": true
+  },
+  {
+    "doc_id": 12449,
+    "question": "who played as killer croc in suicide squad",
+    "gold_answer": "Adewale Akinnuoye - Agbaje",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 3169,
+    "question": "actress who played young celie in color purple",
+    "gold_answer": "Desreta Jackson",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 11763,
+    "question": "who is diane marsh based on looming tower",
+    "gold_answer": "at least three people within the CIA including Alfreda Frances Bikowsky",
+    "answer_type": "normal",
+    "hit": false
+  },
+  {
+    "doc_id": 11270,
+    "question": "who wrote the song it never rains in southern california",
+    "gold_answer": "Albert Hammond ; Mike Hazlewood",
+    "answer_type": "list",
+    "hit": true
+  },
+  {
+    "doc_id": 19782,
+    "question": "with what movie did humphrey bogart win his only oscar",
+    "gold_answer": "The African Queen",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 8667,
+    "question": "inserted on the coronoid process of the mandible",
+    "gold_answer": "the Temporalis and Masseter",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 1423,
+    "question": "who was the original jack on the young and the restless",
+    "gold_answer": "Terry Lester",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 15054,
+    "question": "who was the president during the cuban missle crisis",
+    "gold_answer": "John F. Kennedy",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 17571,
+    "question": "what is a critical hit in dungeons and dragons",
+    "gold_answer": "a roll of 20 ( a 5 % chance )",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 4090,
+    "question": "who played the witch in hansel and gretel",
+    "gold_answer": "Famke Janssen",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 12403,
+    "question": "which composer’s masterpiece is the four seasons",
+    "gold_answer": "Antonio Lucio Vivaldi",
+    "answer_type": "normal",
+    "hit": false
+  },
+  {
+    "doc_id": 2582,
+    "question": "where is the man at the crossroads located",
+    "gold_answer": "30 Rockefeller Plaza , New York City",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 18089,
+    "question": "are lamb ribs the same as rack of lamb",
+    "gold_answer": "No",
+    "answer_type": "yesno",
+    "hit": null
+  },
+  {
+    "doc_id": 9606,
+    "question": "who did de gea used to play for",
+    "gold_answer": "Atlético Madrid",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 11850,
+    "question": "who has won the triple crown of motorsport",
+    "gold_answer": "Graham Hill",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 18918,
+    "question": "when does black clover episode 50 come out",
+    "gold_answer": "September 18 , 2018",
+    "answer_type": "normal",
+    "hit": false
+  },
+  {
+    "doc_id": 6300,
+    "question": "when did the second world war end in europe",
+    "gold_answer": "May 1945",
+    "answer_type": "normal",
+    "hit": false
+  },
+  {
+    "doc_id": 2279,
+    "question": "what is a gs 11 equivalent to in the military",
+    "gold_answer": "O - 3",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 1501,
+    "question": "who plays susan on days of our lives",
+    "gold_answer": "Eileen Davidson",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 7467,
+    "question": "who talks for lotso in toy story 3",
+    "gold_answer": "Ned Beatty",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 9482,
+    "question": "is n korea a member of the un",
+    "gold_answer": "Yes",
+    "answer_type": "yesno",
+    "hit": null
+  },
+  {
+    "doc_id": 2614,
+    "question": "who wrote the book 'silent spring ' inspiring a new environmental movement",
+    "gold_answer": "Rachel Louise Carson",
+    "answer_type": "normal",
+    "hit": false
+  },
+  {
+    "doc_id": 7628,
+    "question": "who form the first political party in nigeria",
+    "gold_answer": "Herbert Macaulay",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 3309,
+    "question": "the amount of salt in water is called",
+    "gold_answer": "salinity",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 12455,
+    "question": "when did eminem's album revival come out",
+    "gold_answer": "December 15 , 2017",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 9108,
+    "question": "when was the sound of music first performed",
+    "gold_answer": "November 16 , 1959",
+    "answer_type": "normal",
+    "hit": false
+  },
+  {
+    "doc_id": 14857,
+    "question": "how many episodes in season 1 animal kingdom",
+    "gold_answer": "10",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 11954,
+    "question": "who prepared the first draught constitution of india",
+    "gold_answer": "Benegal Narsing Rau",
+    "answer_type": "normal",
+    "hit": false
+  },
+  {
+    "doc_id": 5329,
+    "question": "african american winner of oscar tony and emmy",
+    "gold_answer": "Whoopi Goldberg",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 12130,
+    "question": "sequoia national park largest tree in the world",
+    "gold_answer": "General Sherman",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 11641,
+    "question": "when was the last episode of the game",
+    "gold_answer": "August 5 , 2015",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 6865,
+    "question": "who wrote the song gotta travel on",
+    "gold_answer": "Paul Clayton , The Weavers , Larry Ehrlich , and Dave Lazer",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 8748,
+    "question": "who sings with gary allan on every storm",
+    "gold_answer": "Co-writer Hillary Lindsey",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 2339,
+    "question": "who is the captain of nigeria football team",
+    "gold_answer": "John Mikel Obi",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 19960,
+    "question": "is windows defender an antivirus in windows 7",
+    "gold_answer": "No",
+    "answer_type": "yesno",
+    "hit": null
+  },
+  {
+    "doc_id": 5607,
+    "question": "when did india won the cricket world cup for the first time",
+    "gold_answer": "1983",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 17502,
+    "question": "for each glucose molecule broken down in aerobic respiration approximately how may atps are produced",
+    "gold_answer": "around 29 to 30 ATP per glucose",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 8021,
+    "question": "when is the new bleach movie coming out",
+    "gold_answer": "July 20 , 2018",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 5354,
+    "question": "who plays the wanderer in vikings season 3",
+    "gold_answer": "Kevin Durand",
+    "answer_type": "normal",
+    "hit": false
+  },
+  {
+    "doc_id": 15147,
+    "question": "who was the british archaeologist that discovered the royal cemeteries at ur",
+    "gold_answer": "Leonard Woolley",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 12433,
+    "question": "what is the tallest tower in the uk",
+    "gold_answer": "The Shard in Southwark , London",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 8845,
+    "question": "when was the last time tiger woods won a major golf championship",
+    "gold_answer": "2008",
+    "answer_type": "normal",
+    "hit": false
+  },
+  {
+    "doc_id": 18250,
+    "question": "when did the cold war officially start and end",
+    "gold_answer": "1947 ; and either 1989 , when communism fell in Eastern Europe , or 1991 , when the Soviet Union collapsed",
+    "answer_type": "list",
+    "hit": true
+  },
+  {
+    "doc_id": 7196,
+    "question": "who plays the voice of mike in sing",
+    "gold_answer": "Seth MacFarlane",
+    "answer_type": "normal",
+    "hit": false
+  },
+  {
+    "doc_id": 10626,
+    "question": "where is the iliac located in the body",
+    "gold_answer": "the pelvis",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 1832,
+    "question": "who has won the champions league/european cup the most times",
+    "gold_answer": "Real Madrid",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 7505,
+    "question": "is it illegal in illinois to record a conversation",
+    "gold_answer": "Yes",
+    "answer_type": "yesno",
+    "hit": null
+  },
+  {
+    "doc_id": 1051,
+    "question": "where is the us embassy in mexico located",
+    "gold_answer": "Paseo de la Reforma , Colonia Cuauhtémoc , Mexico City",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 10336,
+    "question": "who plays dennis on it's always sunny in philadelphia",
+    "gold_answer": "Glenn Franklin Howerton III",
+    "answer_type": "normal",
+    "hit": false
+  },
+  {
+    "doc_id": 13145,
+    "question": "when is season 7 episode 2 game of thrones",
+    "gold_answer": "July 23 , 2017",
+    "answer_type": "normal",
+    "hit": false
+  },
+  {
+    "doc_id": 8773,
+    "question": "who was the ancient egyptian god of the dead",
+    "gold_answer": "Anubis",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 2168,
+    "question": "who plays beast in the live action beauty and the beast",
+    "gold_answer": "Dan Stevens",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 6913,
+    "question": "where was the movie the ugly truth filmed",
+    "gold_answer": "Sacramento ; Los Angeles ; San Pedro ; Foresthill Bridge near Auburn",
+    "answer_type": "list",
+    "hit": false
+  },
+  {
+    "doc_id": 18585,
+    "question": "when was little red riding hood originally written",
+    "gold_answer": "the 10th century",
+    "answer_type": "normal",
+    "hit": false
+  },
+  {
+    "doc_id": 10311,
+    "question": "when did season 3 of queen of the south start",
+    "gold_answer": "June 21 , 2018",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 6967,
+    "question": "who was reigning monarch of the uk in 1900",
+    "gold_answer": "Victoria",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 16358,
+    "question": "when congress sets aside money for a specific purpose it is called",
+    "gold_answer": "An appropriation bill ( also known as a running bill or supply bill )",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 12964,
+    "question": "who plays tina in wizards of waverly place",
+    "gold_answer": "China Anne McClain",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 15035,
+    "question": "when did the new york stock exchange begin",
+    "gold_answer": "May 17 , 1792",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 4681,
+    "question": "what is the population of the united states of america",
+    "gold_answer": "estimated to have a population of 327,589,916 as of April 23 , 2018",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 8679,
+    "question": "last time canadian dollar was at par with us",
+    "gold_answer": "2007",
+    "answer_type": "normal",
+    "hit": true
+  },
+  {
+    "doc_id": 4575,
+    "question": "what are two common criticisms of evolutionary psychology",
+    "gold_answer": "disputes about the testability of evolutionary hypotheses ; alternatives to some of the cognitive assumptions ( such as massive modularity ) frequently employed in evolutionary psychology",
+    "answer_type": "list",
+    "hit": true
+  },
+  {
+    "doc_id": 8081,
+    "question": "who invented the television and when was it invented",
+    "gold_answer": "Philo Taylor Farnsworth ; 1927",
+    "answer_type": "list",
+    "hit": false
+  }
+]

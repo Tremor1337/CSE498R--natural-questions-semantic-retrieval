@@ -1,0 +1,31 @@
+# Jupyter and Python
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Editors and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Downloaded Natural Questions dataset
+v1.0-simplified_simplified-nq-train.jsonl.gz
+
+# Generated retrieval artifacts (multi-gigabyte files)
+data/*.jsonl
+data/*.npy
+data/*.index
+
+# Rendered notebook exports and downloaded references
+*.html
+*.pdf
+
+# Duplicate/local scratch content
+semantic retrieval system (1).ipynb
+/New folder/

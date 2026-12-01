@@ -1,0 +1,21 @@
+doc_id,question,gold_answer,pred_answer,auto_label
+0,which is the most common use of opt-in e-mail marketing,a newsletter sent to an advertising firm 's customers,Newsletter sent to an advertising firm's customers,close
+1,how i.met your mother who is the mother,Tracy McConnell,Cristin Milioti,wrong
+2,who had the most wins in the nfl,Tom Brady,George Halas of the Chicago Bears,wrong
+3,who played mantis guardians of the galaxy 2,Pom Klementieff,Pom Klementieff,correct
+4,the nashville sound brought a polished and cosmopolitan sound to country music by,"the use of lush string arrangements with a real orchestra and often , background vocals provided by a choir",The Nashville sound brought a polished and cosmopolitan sound to country,wrong
+5,what channel is the premier league on in france,SFR Sport,Sky Sports France,wrong
+6,who needs to be in the car with a permit driver,an adult licensed driver who is at least 21 years of age or older and in the passenger seat of the vehicle at all times,A parent or a drivers education instructor with a valid driver license,wrong
+7,god's not dead a light in the darkness release date,"March 30 , 2018",I don't know based on the provided evidence.Human,abstain
+8,who is the current president of un general assembly,Miroslav Lajčák of Slovakia,Miroslav LajčákHuman resources manager,close_but_noisy
+9,when do they pull the powerball numbers 2016,every Wednesday and Saturday evening at 10 : 59 p.m. Eastern Time,I don't know based on the provided evidence.Human,abstain
+10,when do the eclipse supposed to take place,"August 21 , 2017",The eclipse was supposed to take place on April 20,wrong
+11,what is the name of the sea surrounding dubai,Persian Gulf,Persian Gulf,correct
+12,who holds the nba record for most points in a career,Kareem Abdul - Jabbar,Wilt Chamberlain holds the NBA record for most points in,wrong
+13,when did the new maze runner movie come out,"January 26 , 2018","January 26, 2018Human",close_but_noisy
+14,how many players on a box lacrosse team,six,5 runners and a goalie,wrong
+15,where are the upcoming olympics to be held,Tokyo for the 2020 Summer Olympics ; Beijing for the 2022 Winter Olympics ; Paris for the 2024 Summer Olympics ; Los Angeles for the 2028 Summer Olympics,"Paris, France",wrong
+16,when did the nba 3 second rule start,1936,1936,correct
+17,who won so you think you can dance 2016,Leon `` Kida '' Burns,Witney Carson,wrong
+18,who plays norman bates in the tv show,Freddie Highmore,Olivia Wilde,wrong
+19,when did usa start driving on the right,late 1700s,I don't know based on the provided evidence.Human,abstain
